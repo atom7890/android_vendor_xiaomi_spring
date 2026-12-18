@@ -32,6 +32,7 @@ ________________________________________________________________________________
     <PerfConfigs>
 
                 <!--Vendor Properties -->
+                <Prop Name="ro.vendor.wlc.exit.timeout" Value="120000"/>
                 <Prop Name="vendor.iop.enable_uxe" Value="0" />
                 <Prop Name="vendor.debug.enable.lm" Value="true" />
                 <Prop Name="vendor.enable.prefetch" Value="false" />
